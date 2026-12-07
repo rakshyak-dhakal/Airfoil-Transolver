@@ -1,0 +1,19 @@
+﻿# Dataset
+dataset/
+*.npy
+
+# Intermediate training checkpoints
+transolver_checkpoint_epoch2.pth
+transolver_latest_checkpoint.pth
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment files
+.venv/
+venv/
+.env

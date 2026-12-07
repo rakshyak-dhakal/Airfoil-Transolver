@@ -1,0 +1,7 @@
+Metric,Value
+Mean Relative L2 Error,0.0065287016332149506
+Standard Deviation of Relative L2 Error,0.0034071526024490595
+Mean Absolute Error,0.0023649383801966906
+Root Mean Squared Error,0.0061176614835858345
+R2 Score,0.9980354905128479
+Pearson Correlation,0.9990176015836311
